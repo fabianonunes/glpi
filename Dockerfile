@@ -30,8 +30,8 @@ RUN <<EOT
   rm -rf /var/lib/apt/lists/*
 EOT
 
-ARG GLPI_VERSION=11.0.12
-ARG GLPI_SHA256=8f54c911461716f0e53d9dca16242beb3d22a5c3f134b77a67ca6465ed7b5a00
+ARG GLPI_VERSION=11.0.13
+ARG GLPI_SHA256=bbecfa564867d1d93f08b15cd7aac87e4c7f0d4c4855bc1964f68db76f20f738
 RUN <<EOT
   set -ex;
   base=https://github.com/glpi-project/glpi/releases/download
